@@ -1,0 +1,32 @@
+{
+ "title": "Poster idea for a pottery class (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "First draft"
+  },
+  {
+   "say": "I run Clayground, a small pottery studio. Offer: a two-hour beginner wheel class on Saturday mornings, 45 dollars, clay included. Headline: 'Get your hands dirty.' Make a simple poster as an SVG (800x1000) with the headline, offer and a simple pot shape. One svg code block."
+  },
+  {
+   "heading": "Changing one thing at a time"
+  },
+  {
+   "say": "Version 2: same poster, but only change the colours to warm terracotta and cream. One svg code block."
+  },
+  {
+   "say": "Version 3: keep version 2's colours but make the headline twice as large and move the price to a round badge in the corner. One svg code block."
+  },
+  {
+   "say": "In three bullets, what did each version change and which works best on a phone screen?"
+  },
+  {
+   "heading": "Captions"
+  },
+  {
+   "say": "Write a Facebook caption (2-3 sentences) and an Instagram caption with five hashtags for the final poster."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run.",
+ "artifacts": true
+}
